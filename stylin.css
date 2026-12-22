@@ -1,0 +1,65 @@
+h1{
+    color:black;
+    background-color: cornflowerblue;
+     text-align:center;
+     width:100%;
+     padding:15px 0;
+     box-sizing:border-box;
+     margin:0;
+    
+}
+button{
+    background-color: blue;
+    color:white;
+    text-align: center;
+    cursor:pointer;
+    margin-top:30px;
+    display:inline-block;
+    
+}
+fieldset{
+    width:50%;
+    padding:0;
+    margin:0;
+}
+
+label{
+    display:inline-block;
+    width:150px;
+
+}
+input{
+    padding:10px;
+}
+
+header{
+    width:100%;
+    padding:5px;
+
+}
+button:hover{
+    background-color: red;
+}
+.button-container{
+    text-align:center;
+    align-items:center;
+}
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
