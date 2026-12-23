@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Student Registration Form</h1>
+    <p>Register for Internship Programs</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a> 
+    <a href="about.html">About</a> 
+    <a href="internship.html">Internships</a> 
+    <a href="registration.html">Registration</a> 
+    <a href="student-dashboard.html">Dashboard</a> 
+    <a href="attendance.html">Attendance</a> 
+    <a href="gallery.html">Gallery</a> 
+    <a href="faq.html">FAQ</a> 
+    <a href="contact.html">Contact</a> 
+    <a href="html-reference.html">HTML Tags</a>
+</nav>
+
+<main>
+
+    <section>
+
+        <h2>Personal Information</h2>
+
+        <form action="#" method="post"
+              enctype="multipart/form-data"
+              autocomplete="on">
+
+            <fieldset>
+
+                <legend>Personal Details</legend>
+
+                <input type="hidden" name="student_id"
+                       value="STU101">
+
+                <label for="name">Full Name:</label><br>
+
+                <input type="text" id="name"name="name"placeholder="Enter your name"required autofocus minlength="2" maxlength="60"><br><br>
+
+                <label for="password">Password:</label><br>
+
+                <input type="password" id="password" name="password" required minlength="8"><br><br>
+
+                <label for="email">Email:</label><br>
+
+                <input type="email"id="email" name="email" placeholder="Enter email" required><br><br>
+
+                <label for="age">Age:</label><br>
+
+                <input type="number" id="age" name="age" min="16" max="100" value="20"><br><br>
+
+                <label for="phone">Mobile Number:</label><br>
+
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digit number"><br><br>
+
+                <label for="website">Portfolio URL:</label><br>
+
+                <input type="url" id="website" name="website" placeholder="https://example.com"><br><br>
+
+                <label for="search">Search Domain:</label><br>
+
+                <input type="search" id="search" name="search" list="domains">
+
+                <datalist id="domains">
+                    <option value="Web Development">
+                    <option value="Java Development">
+                    <option value="Python Programming">
+                    <option value="Data Analytics">
+                </datalist>
+
+                <br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+
+                <input type="date" id="dob" name="dob"><br><br>
+
+                <label for="time">Preferred Time:</label><br>
+
+                <input type="time" id="time" name="time"><br><br>
+
+                <label for="datetime">Interview Date and Time:</label><br>
+
+                <input type="datetime-local" id="datetime" name="datetime"><br><br>
+
+                <label for="month">Joining Month:</label><br>
+
+                <input type="month" id="month" name="month"><br><br>
+
+                <label for="week">Joining Week:</label><br>
+
+                <input type="week" id="week" name="week"><br><br>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>Academic Information</legend>
+
+                <label for="college">College Name:</label><br>
+
+                <input type="text" id="college" name="college" placeholder="Enter college name"><br><br>
+
+                <label for="qualification">Qualification:</label><br>
+
+                <select id="qualification" name="qualification">
+
+                    <option value="">Select Qualification</option>
+
+                    <optgroup label="Undergraduate">
+                        <option>B.E.</option>
+                        <option>B.Tech</option>
+                        <option>B.Sc</option>
+                        <option>BCA</option>
+                    </optgroup>
+
+                    <optgroup label="Other">
+                        <option>Diploma</option>
+                        <option>MCA</option>
+                        <option>M.Sc</option>
+                    </optgroup>
+
+                </select>
+
+                <br><br>
+
+                <label for="domain">Internship Domain:</label><br>
+
+                <select id="domain" name="domain">
+
+                    <option>Web Development</option>
+                    <option>Java Development</option>
+                    <option>Python Programming</option>
+                    <option>Data Analytics</option>
+
+                </select>
+
+                <br><br>
+
+                <p>Learning Mode:</p>
+
+                <input type="radio"
+                       name="mode"
+                       value="online"
+                       checked> Online
+
+                <input type="radio" name="mode" value="offline"> Offline
+
+                <input type="radio" name="mode" value="hybrid"> Hybrid
+
+                <br><br>
+
+                <p>Skills Known:</p>
+
+                <input type="checkbox" name="skills" value="html"> HTML
+
+                <input type="checkbox" name="skills" value="java"> Java
+
+                <input type="checkbox" name="skills" value="python"> Python<br><br>
+
+                <label for="resume">Upload Resume:</label><br>
+
+                <input type="file" id="resume" name="resume" accept=".pdf"><br><br>
+
+                <label for="range">Skill Level:</label><br>
+
+                <input type="range" id="range" name="range" min="0" max="10" value="5"><br><br>
+
+                <label for="color">Choose Profile Color:</label><br>
+
+                <input type="color" id="color" name="color"><br><br>
+
+                <label for="comments">Additional Information:</label><br>
+
+                <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Enter your details"></textarea>
+
+                <br><br>
+
+                <input type="checkbox" name="terms" required>
+                I agree to the terms and conditions.
+
+            </fieldset>
+            <br>
+            <input type="submit" value="Register">
+
+            <input type="reset" value="Reset">
+
+            <button type="button" disabled>
+                Disabled Button
+            </button>
+
+            <input type="image" src="https://dummyimage.com/120x35/245b78/ffffff.png&text=Submit" alt="Submit Image" width="120" height="35">
+        </form>
+    </section>
+</main>
+<footer>
+    <hr>
+
+    <p>Student Internship Management Portal</p>
+</footer>
+</body>
+</html>
