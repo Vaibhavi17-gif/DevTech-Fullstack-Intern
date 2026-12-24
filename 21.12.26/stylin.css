@@ -93,3 +93,29 @@ button {
 button:hover {
     background-color: rgb(242, 87, 159);
 } */
+ /* 24.12.26 */
+
+/* body{
+    color: black;
+    background-color: beige;
+    margin:auto;
+    padding: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.7;
+    background-image:url("asset/images (1).jfif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+button{
+    background-color:blue;
+    color:white;
+    cursor:pointer;
+}
+button:hover{
+    background-color: red;
+}
+h1{
+    background-color: chocolate;
+} */
+
