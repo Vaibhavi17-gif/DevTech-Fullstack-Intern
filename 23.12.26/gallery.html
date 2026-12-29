@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internship Gallery</title>
+</head>
+<body>
+    <header>
+        <h1>Internship Gallery</h1>
+    </header>
+    <nav>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="internship.html">Internship Programs</a></li>
+        <li><a href="registration.html">Student Registration</a></li>
+        <li><a href="student-dashboard.html">Student Dashboard</a></li>
+        <li><a href="attendance.html">Attendance</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="html-reference.html">HTML Tags Documentation</a></li>    
+    </nav>
+    <main>
+        <section>
+            <h2>Image Gallery</h2>
+            <figure>
+                <picture>
+                    <source media="(min-width:700px)"
+                    srcset="https://dummyimage.com/600x300/ddd/000&text=Students">
+                    <img src="https://dummyimage.com/400x200/ddd/000&text=Students"
+                    alt="Students learning" width="400">
+                </picture>
+                <figcaption>Students learning together.</figcaption>
+            </figure>
+            <figure>
+                <img src="https://dummyimage.com/500x200/ddd/000&text=Workshop"
+                alt="Workshop" usemap="#workshop" width="500">
+                <figcaption>Internship Workshop</figcaption>
+            </figure>
+            <map name="workshop">
+                <area shape="rect" coords="0,0,500,200"
+                href="internship.html" alt="Internship Programs">
+            </map>
+        </section>
+        <section>
+            <h2>Video Resource</h2>
+            <video width="400" controls>
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+        <section>
+            <h2>Audio Resource</h2>
+            <audio controls>
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+                type="audio/mpeg">
+            </audio>
+        </section>
+        <section>
+            <h2>Embedded Resources</h2>
+            <iframe src="about.html" width="400" height="200"
+            title="About Page"></iframe>
+            <object data="sample.pdf" type="application/pdf"
+            width="400" height="200">
+                PDF not available.
+            </object>
+            <embed src="sample.pdf" type="application/pdf"
+            width="400" height="150">
+        </section>
+        <section>
+            <h2>HTML Video Example</h2>
+            <pre>
+                <code>
+    video controls
+    source src="video.mp4"
+    /video&
+                </code>
+            </pre>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>Student Internship Portal</p>
+    </footer>
+</body>
+</html>

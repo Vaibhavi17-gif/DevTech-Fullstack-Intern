@@ -1,0 +1,18 @@
+let display=document.getElementById("display");
+
+function addValue(value){
+    display.value=display.value+value;
+}
+
+function clearDisplay(){
+    display.value="";
+}
+
+function deleteLast(){
+    display.value=display.value.slice(0,-1);
+}
+
+function calculate(){
+    let answer=eval(display.value);
+    display.value=answer;
+}
