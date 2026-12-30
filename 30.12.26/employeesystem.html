@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Registration Form</title>
+    <link rel="stylesheet" href="employeesystem.css">
+</head>
+<body>
+    <h1>Employee Registration Form</h1>
+    
+    <form>
+        <label for="fname">Full Name:</label>
+        <input type="text" name="fname" id="fname" placeholder="Enter your first name" required>
+        <br><br>
+
+        <label for="lname">Last Name:</label>
+        <input type="text" name="lname" id="lname" placeholder="Enter your last name" required>
+        <br><br>
+
+        <label for="empid">Employee Id:</label>
+        <input type="number" name="empid" id="empid" placeholder="Enter your employee id" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="Enter your email id" required>
+        <br><br>
+
+        <label for="phoneno.">Phone No.:</label>
+        <input type="tel" name="phoneno." id="phoneno." pattern="[0-9][10]" maxlength="10" placeholder="Enter your phone no." required>
+        <br><br>
+
+        <label>Select Department:</label>
+        <select id="department" name="department">
+        <option value="Select Department">Select Department</option>
+        <option value="Human Resources">Human Resources</option>
+        <option value="IT">IT</option>
+        <option value="Marketing">Marketing</option>
+        <option value="Finance and Accounting">Finance and Accounting</option>
+        </select>
+        <br><br>
+
+        <label>Designation:</label>
+        <select id="designation" name="designation">
+        <option value="Designation">Designation</option>
+        <option value="Managing Director">Mananging Director</option>
+        <option value="Web Developer">Web Developer</option>
+        <option value="Data Analyst">Data Analyst</option>
+        <option value="Software Developer">Software Developer</option>
+        </select>
+        <br><br>
+
+        <label for="joindate">Joining Date:</label>
+        <input type="date" id="date" name="date" placeholder="Enter your joining date" required>
+        <br><br>
+
+        <label for>Salary:</label>
+        <select id="salary" name="salary">
+        <option value="Salary">Salary</option>
+        <option value="350000">350000</option>
+        <option value="50000">50000</option>
+        <option value="70000">70000</option>
+        <option value="85000">85000</option>
+        </select>
+        <br><br>
+
+        <div class="button-container">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+    
+</body>
+</html>

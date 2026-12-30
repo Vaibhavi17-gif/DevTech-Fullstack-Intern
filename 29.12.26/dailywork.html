@@ -6,7 +6,23 @@
     <title>Document</title>
 </head>
 <body>
-    <script src="dailywork.js"></script>
+    <script src="dailywork(2).js"></script>
+   
+     <h2 id="demo">My first DOM program</h2>
+    <button onclick="changeColour()">Change Colour</button>
+    <script>
+        function changeColour(){
+            document.getElementById("demo").style.color="red";
+        }
+    </script> 
+
+    <h1 id="heading">My first DOM program</h1>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+        function changeText(){
+            document.getElementById("heading").innerHTML="Welcome to my home";
+        }
+    </script>
     
 </body>
 </html>
