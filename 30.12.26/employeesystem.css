@@ -7,7 +7,7 @@ body{
 form{
     background-color: white;
     width:500px;
-    padding:25px;
+    padding:30px;
     margin:auto;
     border:1px solid black;
     border-radius: 12px;
@@ -15,6 +15,7 @@ form{
 h1{
     text-align: center;
     margin-bottom: 25px;
+    font-size:32px;
     
 }
 label{
@@ -36,3 +37,5 @@ button{
 button:hover{
     background-color:red;
 }
+
+

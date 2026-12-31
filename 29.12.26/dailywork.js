@@ -76,8 +76,8 @@
 // let username=prompt("Vaibhavi");
 // console.log("hello" +username);
 
-// let j= parseInt(prompt("Enter the first number"));
-// let y= parseInt(prompt("Enter the second number"));
+// let j= Number(prompt("Enter the first number"));
+// let y= Number(prompt("Enter the second number"));
 // let sum = j+y;
 // console.log(sum);
 

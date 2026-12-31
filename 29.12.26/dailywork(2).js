@@ -118,7 +118,7 @@ console.log(colors);
 colors.unshift("maroon");    //adds at the start
 console.log(colors);
 console.log(colors.length);
-console.log(fruits[0]);
+console.log(colors[0]);
 
 let message="Welcome to my world";
 console.log(message.length);
@@ -126,6 +126,9 @@ console.log(message.toUpperCase());
 console.log(message.toLowerCase());
 console.log(message.includes("my")); //checks if it contains that word or notand gives ans in boolean
 console.log(message.slice(0,6));
+
+
+
 
 
 
